@@ -1,0 +1,237 @@
+(footprint "FR_Outline"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7b228489-73df-4466-a114-565b24313420")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "FR_Outline"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0128cdcc-b0ce-40b8-a538-47e7f1e8757f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ec764afb-1629-4fbf-bc93-6aa6af17be28")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "595dbfb4-0923-4e2d-9712-347ee81148c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2c4e6597-4bfd-4dd1-9cc9-0b5c3bcb5142")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -53 -5.808)
+		(end -53 -17.308)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2d0c3008-0149-47a9-93bd-5392ce379d3e")
+	)
+	(fp_line
+		(start -53 -5.808)
+		(end -38 -5.808)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "78d4172c-6791-4c2d-96f8-eff3bf352969")
+	)
+	(fp_line
+		(start -53 24.192)
+		(end -53 34.808)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8da3c541-a292-436d-988f-d1ea3d8139ff")
+	)
+	(fp_line
+		(start -50 36.808)
+		(end 44 36.808)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6360bcf1-dd0e-4f22-9933-10847347e98f")
+	)
+	(fp_line
+		(start -38 -5.808)
+		(end -38 24.192)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e39e580c-2679-4041-aa15-d6039f456404")
+	)
+	(fp_line
+		(start -38 24.192)
+		(end -53 24.192)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4a850cbe-b56c-4ac3-b2ea-3d591d3dbd00")
+	)
+	(fp_line
+		(start 32 -5.808)
+		(end 32 24.192)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "cdf972af-a99e-4551-8120-852f857b2386")
+	)
+	(fp_line
+		(start 32 24.192)
+		(end 47 24.192)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ba1c9e48-2f9d-429a-98b7-96dc7fdb2281")
+	)
+	(fp_line
+		(start 47 -5.808)
+		(end 32 -5.808)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a4fc34c3-d4c2-4743-982f-a93c51054f64")
+	)
+	(fp_line
+		(start 47 -5.808)
+		(end 47 -17.308)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c30bae3e-0871-4d73-9b60-e44ec0ce7a8f")
+	)
+	(fp_line
+		(start 47 24.192)
+		(end 47 34.808)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "47c76376-6959-48bf-945e-6f46e26e1354")
+	)
+	(fp_arc
+		(start -53 -17.308)
+		(mid -44.08586 -32.595492)
+		(end -30 -43.308)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "28521f1b-15c7-45e8-a659-a67569e9ed3a")
+	)
+	(fp_arc
+		(start -50 36.808)
+		(mid -51.857512 36.344268)
+		(end -53 34.808)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f7d53f64-b05b-4617-a82c-70476d1612d8")
+	)
+	(fp_arc
+		(start -30 -43.308)
+		(mid -3 -59.692002)
+		(end 24 -43.308)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "bb6326d2-55dd-42f6-b570-4e89229473b0")
+	)
+	(fp_arc
+		(start 24 -43.308)
+		(mid 38.085863 -32.595494)
+		(end 47 -17.308)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "430f6ccd-8325-4405-a8e0-6c4d365400da")
+	)
+	(fp_arc
+		(start 47 34.808)
+		(mid 45.857511 36.344267)
+		(end 44 36.808)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "42e9bd22-0589-4d14-9b24-59b21e1df9d9")
+	)
+)

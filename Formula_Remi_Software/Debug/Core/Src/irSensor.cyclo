@@ -1,0 +1,9 @@
+../Core/Src/irSensor.c:12:13:ADC1_Select_CH9	2
+../Core/Src/irSensor.c:22:13:ADC1_Select_CH8	2
+../Core/Src/irSensor.c:32:13:ADC1_Select_CH5	2
+../Core/Src/irSensor.c:42:13:ADC1_Select_CH4	2
+../Core/Src/irSensor.c:53:7:measure_dist	5
+../Core/Src/irSensor.c:112:6:calibrateIR	1
+../Core/Src/irSensor.c:122:5:wallFront	2
+../Core/Src/irSensor.c:133:5:wallLeft	2
+../Core/Src/irSensor.c:141:5:wallRight	2

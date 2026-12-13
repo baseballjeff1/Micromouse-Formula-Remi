@@ -1,0 +1,9 @@
+../Core/Src/irSensor.c:12:13:ADC1_Select_CH9	24	static
+../Core/Src/irSensor.c:22:13:ADC1_Select_CH8	24	static
+../Core/Src/irSensor.c:32:13:ADC1_Select_CH5	24	static
+../Core/Src/irSensor.c:42:13:ADC1_Select_CH4	24	static
+../Core/Src/irSensor.c:53:7:measure_dist	40	static
+../Core/Src/irSensor.c:112:6:calibrateIR	8	static
+../Core/Src/irSensor.c:122:5:wallFront	24	static
+../Core/Src/irSensor.c:133:5:wallLeft	8	static
+../Core/Src/irSensor.c:141:5:wallRight	8	static
