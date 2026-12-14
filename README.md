@@ -1,10 +1,10 @@
 # Micromouse Formula Remi
 
 ## Overview
-This was a year-long embedded systems and robotics project I completed with IEEE @ UCI in a small team. The goal was to design, develop, program, and test a mouse-shaped robot that can autonomously solve a 16x16 maze. Throughout the project, I gained hands-on experience in PCB design, soldering, STM32 microcontroller programming, and PID control.
+This was a year-long embedded systems and robotics project I completed with IEEE @ UCI in a small team. The goal was to design, develop, program, and test a mouse-shaped robot that can autonomously solve a 16x16 maze. Throughout the project, I gained hands-on experience in PCB design, soldering, STM32 microcontrollers, and hardware/software debugging.
 
 ## Formula Remi Software
-This folder contains all of the embedded C firmware. Using the STM32CubeIDE, we used HAL to configure microcontroller pins for various functions such as I/O, ADC, and clocks.
+This folder contains all of the embedded C firmware. Using the STM32CubeIDE, we used HAL to configure microcontroller pins for various functions such as I/O, ADC, and clocks. Each file in Core > Src represents a different function of the mouse, including motor movement, IR wall scanning, floodfill algorithm, and PID control systems. With a large codebase, I had to understand how functions interact on a systems level to maintain coherence. I also learned good coding practices such as initializing global variables and keeping functions concise.
 
 ## Bare Mouse
 This folder contains our PCB design of the mouse, which our team designed on KiCAD. It includs the schematic and layout files. The PCB contains a 2-layer ground plane to elimate the need for ground traces across all subcircuits. Our team laid out THT and SMD components such as resistors, LEDs, motor/encoder pairs, IR emitter/receiver pairs, capacitors, buck converters, etc. This portion taught me how to place components wisely, keep large voltage traces short, and solder.
